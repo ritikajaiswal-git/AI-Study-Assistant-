@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+# Uploaded files and generated FAISS indexes
+backend/data/uploads/
+backend/data/faiss_index/
+backend/data/faiss_indexes/

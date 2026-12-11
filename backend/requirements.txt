@@ -1,0 +1,9 @@
+python-dotenv
+langchain
+langchain-groq
+fastapi
+uvicorn
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+python-multipart
+json-repair
