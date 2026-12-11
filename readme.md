@@ -1,60 +1,95 @@
-# AI Study Assistant – Agentic Learning Companion
+# AI Study Assistant
 
-## Project Overview
+An AI-powered learning companion that helps students understand concepts, interact with study materials, generate quizzes, and plan their studies.
 
-An AI-powered study assistant designed to help students understand topics, generate quizzes, create study plans, and learn from their uploaded study materials.
+## Features
+
+- **PDF Q&A:** Upload PDFs and ask document-based questions.
+- **RAG Pipeline:** Context-aware retrieval using embeddings and FAISS.
+- **Topic Explainer:** Generate explanations for complex topics.
+- **Quiz Generator:** Create interactive quizzes with performance evaluation.
+- **Study Planner:** Generate structured study schedules.
+- **Conversational Memory:** Maintain context across interactions.
+
+## Tech Stack
+
+| Component | Technologies |
+|---|---|
+| Frontend | Streamlit |
+| Backend | FastAPI, Python |
+| AI & Agents | LangChain, LangGraph, Groq |
+| RAG & Vector Search | FAISS, Sentence Transformers |
+| Database | PostgreSQL |
+| Document Processing | PDF Loader, Text Chunking |
 
 ## Project Structure
 
 ```text
-AI-STUDY-ASSISTANT/
-│
+AI-Study-Assistant/
 ├── backend/
-│   ├── __init__.py
-│   │
-│   └── app/
-│       ├── __init__.py
-│       ├── main.py
-│       │
-│       ├── llm/
-│       │   ├── __init__.py
-│       │   └── llm_setup.py
-│       │
-│       ├── prompts/
-│       │   ├── __init__.py
-│       │   └── prompt_templates.py
-│       │
-│       ├── tools/
-│       │   ├── __init__.py
-│       │   ├──  study_planner.py
-│       │   ├── quiz_generator.py
-│       │   └── topic_explainer.py
-│       │
-│       └── agents/
-│           ├── __init__.py
-│           └── study_agent.py
-│
+│   ├── app/
+│   │   ├── agents/
+│   │   ├── llm/
+│   │   ├── prompts/
+│   │   ├── rag/
+│   │   ├── tools/
+│   │   └── main.py
+│   ├── data/
+│   ├── requirements.txt
+│   └── setup_checkpointer.py
 ├── frontend/
-│
+│   └── app.py
+├── docs/
+│   └── learning_notes.md
 ├── tests/
-│
-├── .env
 ├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
+└── .gitignore
 ```
 
-## Tech Stack
+## Getting Started
 
-- Python
-- LangChain
-- LangGraph
-- Groq
-- FastAPI
-- React
-- PostgreSQL
+**1. Clone the repository**
 
-## Project Development
+```bash
+git clone https://github.com/ritikajaiswal-git/AI-Study-Assistant-.git
+cd AI-Study-Assistant-
+```
 
-The project will be developed step by step, with each module implemented and tested independently before integration.
+**2. Create and activate a virtual environment**
+
+```bash
+python -m venv .venv
+```
+
+**3. Install dependencies**
+
+```bash
+pip install -r backend/requirements.txt
+```
+
+**4. Configure environment variables**
+
+Create a `.env` file using `.env.example` and add the required API keys and database credentials.
+
+**5. Run the backend**
+
+```bash
+cd backend
+uvicorn app.main:app --reload
+```
+
+**6. Run the frontend** (in a separate terminal)
+
+```bash
+cd frontend
+streamlit run app.py
+```
+
+## Future Improvements
+
+- Enhanced agent workflows.
+- Improved learning progress tracking.
+
+---
+
+**Built with Python and Agentic AI.**
