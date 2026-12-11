@@ -7,3 +7,7 @@ langgraph-checkpoint-postgres
 psycopg[binary,pool]
 python-multipart
 json-repair
+langchain-community
+langchain-huggingface
+sentence-transformers
+pypdf
