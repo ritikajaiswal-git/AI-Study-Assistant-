@@ -46,6 +46,15 @@ AI-Study-Assistant/
 └── .gitignore
 ```
 
+## How It Works
+
+1. **User Interaction:** Users interact with the Streamlit frontend to access different learning features.
+2. **API Communication:** The frontend sends requests to the FastAPI backend.
+3. **Agent Processing:** LangGraph coordinates the AI workflow and invokes the relevant tools.
+4. **RAG Pipeline:** For PDF-based queries, documents are processed, converted into embeddings, and stored in FAISS for relevant context retrieval.
+5. **AI Response:** The LLM generates responses based on the user's query and retrieved context.
+6. **Conversation Memory:** PostgreSQL maintains conversation state across interactions.
+
 ## Getting Started
 
 **1. Clone the repository**
